@@ -1,3 +1,21 @@
+- id: delphin2026vision
+  year: 2026
+  theme: industrial
+  title: "A Vision-Based Framework for Manual Assembly Verification and Adaptive Operator Assistance"
+  authors: "Naveen Joseph Delphin, Leonardo Venturoso, Isabella Soraruf and Marco Todescato"
+  venue: "arXiv preprint"
+  selected: true
+  badge:
+    label: "arXiv"
+    url: "https://arxiv.org/abs/2611.27293"
+  bibtex: |
+    @article{delphin2026vision,
+      title={A Vision-Based Framework for Manual Assembly Verification and Adaptive Operator Assistance},
+      author={Delphin, Naveen Joseph and Venturoso, Leonardo and Soraruf, Isabella and Todescato, Marco},
+      journal={arXiv preprint arXiv:2611.27293},
+      year={2026},
+    }
+
 - id: garbin2026automatic
   year: 2026
   theme: industrial
@@ -22,7 +40,7 @@
   title: "LTS-BikePlan: A Data-Driven Tool for Enhancing Cycling Infrastructure and Safety"
   authors: "Leonardo Venturoso, Munazza Usmani, Riccardo Nanni, and Maurizio Napolitano"
   venue: "Journal of Urban Technology"
-  selected: true
+  selected: false
   badge:
     label: "JUT"
     url: "https://doi.org/10.1080/10630732.2026.2639290"
