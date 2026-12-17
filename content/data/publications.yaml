@@ -1,3 +1,21 @@
+- id: bowen2026estimating
+  year: 2026
+  theme: industrial, sensing
+  title: "Estimating Operator Fatigue During Manual Assembly with a State-Space Model of Wearable Eye-Tracking Signals"
+  authors: "Margaret Bowen, Shengbo Kang, Leonardo Venturoso, Isabella Soraruf, Christoph Huber-Huber and Marco Todescato"
+  venue: "arXiv preprint"
+  selected: true
+  badge:
+    label: "arXiv"
+    url: "https://arxiv.org/abs/2612.26384"
+  bibtex: |
+    @article{bowen2026estimating,
+      title={Estimating Operator Fatigue During Manual Assembly with a State-Space Model of Wearable Eye-Tracking Signals},
+      author={Bowen, Margaret and Kang, Shengbo and Venturoso, Leonardo and Soraruf, Isabella and Huber-Huber, Christoph and Todescato, Marco},
+      journal={arXiv preprint arXiv:2612.26384},
+      year={2026},
+    }
+    
 - id: delphin2026vision
   year: 2026
   theme: industrial
@@ -22,7 +40,7 @@
   title: "Automatic weld seam segmentation for industrial quality control: a comparison of RGB and polarimetric imaging with CNN and transformer architectures"
   authors: "Simone Garbin, Leonardo Venturoso, and Marco Todescato"
   venue: "arXiv preprint"
-  selected: true
+  selected: false
   badge:
     label: "arXiv"
     url: "https://arxiv.org/abs/2608.25465"
