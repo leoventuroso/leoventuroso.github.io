@@ -1,6 +1,6 @@
 - id: bowen2026estimating
   year: 2026
-  theme: industrial, sensing
+  theme: [industrial, sensing]
   title: "Estimating Operator Fatigue During Manual Assembly with a State-Space Model of Wearable Eye-Tracking Signals"
   authors: "Margaret Bowen, Shengbo Kang, Leonardo Venturoso, Isabella Soraruf, Christoph Huber-Huber and Marco Todescato"
   venue: "arXiv preprint"
